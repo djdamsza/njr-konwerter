@@ -2,23 +2,70 @@
 releases/*
 !releases/.gitkeep
 
+# PyInstaller / CMake / lokalny staging CI
+dist/
+build/
+_upload/
+_dmg_root/
+_dmg_staging*/
+flat/
+release-assets/
+editor/build/
+editor/dist/
+editor/engine_bridge/build/
+editor/engine_bridge/build-test/
+editor/engine-build-windows.log
+njr-engine-export
+njr-engine-export.exe
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+.venv-*/
+venv/
+env/
+editor/.venv/
+editor/.venv-*/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+.tox/
+.nox/
+editor/logs/
+
+# Node (gdyby się pojawił)
+node_modules/
+
+# Binarki / instalatory / backupy — nie źródło
+*.dmg
+*.exe
+*.app/
+*.pkg
+*.msi
+*.zip
+*.tar.gz
+*.tgz
+*.whl
+
+# OS / edytory
 .DS_Store
 ._*
 Thumbs.db
+Desktop.ini
 *.swp
+*~
 .idea/
 .vscode/
+
 *.log
-editor/build/
-editor/dist/
-editor/__pycache__/
-editor/**/__pycache__/
-editor/.venv/
-editor/.venv-*/
-editor/.pytest_cache/
-editor/logs/
-editor/engine_bridge/build/
-editor/engine_bridge/build-test/
 
 # Lokalne raporty / artefakty diagnostyczne
 editor/linki_rebuild_report.json
