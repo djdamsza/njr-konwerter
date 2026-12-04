@@ -47,7 +47,7 @@ cd editor
 python3 -m unittest test_roundtrip_formats -v
 ```
 
-- **API (Flask):** `python3 test_api.py` — wymaga `test-backup-vdj.zip` lub ścieżki w `BACKUP_PATHS`.
+- **API (Flask):** `python3 test_api.py` — wymaga lokalnego backupu VDJ (`NJR_TEST_BACKUP` albo ścieżka w `BACKUP_PATHS`).
 - **Round-trip formatów:** syntetyczne testy bez serwera (patrz wyżej).
 - **Z prawdziwym backupem ZIP:**
 

@@ -29,7 +29,6 @@ jobs:
           test -f GITHUB.md
           test -f .github/macos-entitlements.plist
           test -x scripts/build-local.sh
-          test -x scripts/github-bootstrap.sh
           test -f scripts/deploy-to-server.example.sh
           test -f editor/njr.spec
           test -f editor/version_info.py
